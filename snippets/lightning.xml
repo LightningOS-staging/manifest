@@ -229,4 +229,6 @@
   <project path="system/security" name="system_security" groups="pdk" remote="lightning" />
   <project path="system/usb" name="system_usb" groups="pdk" remote="lightning" />
   <project path="trusty/user/base" name="trusty_user_base" groups="trusty,pdk" remote="lightning" />
+  <project path="packages/apps/Seedvault" name="packages_apps_Seedvault" remote="lightning" />
+  <project path="packages/apps/Twelve" name="packages_apps_Twelve" remote="lightning" />
 </manifest>
