@@ -86,6 +86,7 @@
   <project path="packages/apps/AppLocker" name="packages_apps_AppLocker" remote="lightning" />
   <project path="packages/apps/LightningBrowser" name="packages_apps_LightningBrowser" remote="lightning" />
   <project path="packages/apps/BtHelper" name="packages_apps_BtHelper" remote="lightning" />
+  <project path="packages/apps/Backgrounds" name="packages_apps_Backgrounds" remote="lightning" />
   <project path="packages/apps/ColumbusService" name="packages_apps_ColumbusService" remote="lightning" />
   <project path="packages/apps/FaceUnlock" name="packages_apps_FaceUnlock" remote="lightning" />
   <project path="packages/apps/GameSpace" name="packages_apps_GameSpace" remote="lightning" />
@@ -180,8 +181,10 @@
   <project path="packages/apps/Car/SystemUI" name="packages_apps_Car_SystemUI" groups="pdk-fs,pdk-cw-tvc" remote="lightning" />
   <project path="packages/apps/CellBroadcastReceiver" name="packages_apps_CellBroadcastReceiver" groups="pdk-cw-fs,pdk-fs" remote="lightning" />
   <project path="packages/apps/Contacts" name="packages_apps_Contacts" groups="pdk-fs" remote="lightning" />
+  <project path="packages/apps/DeskClock" name="packages_apps_DeskClock" groups="pdk-fs" remote="lightning" />
   <project path="packages/apps/ContactsPicker" name="packages_apps_ContactsPicker" groups="pdk-fs" remote="lightning" />
   <project path="packages/apps/Dialer" name="packages_apps_Dialer" groups="pdk-fs" remote="lightning" />
+  <project path="packages/apps/Glimpse" name="packages_apps_Glimpse" remote="lightning" />
   <project path="packages/apps/DocumentsUI" name="packages_apps_DocumentsUI" groups="pdk-cw-fs,pdk-fs" remote="lightning" />
   <project path="packages/apps/EmergencyInfo" name="packages_apps_EmergencyInfo" groups="pdk-fs" remote="lightning" />
   <project path="packages/apps/ManagedProvisioning" name="packages_apps_ManagedProvisioning" groups="pdk-fs" remote="lightning" />
