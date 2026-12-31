@@ -142,6 +142,7 @@
   <project path="vendor/lineage" name="vendor_lightning" remote="lightning" />
   <project path="vendor/pixel-style" name="vendor_pixel-style" remote="lightning" />
   <project path="vendor/gms" name="vendor_gms" remote="lightning" />
+  <project path="vendor/microg" name="vendor_microg" remote="lightning" />
   <project path="bootable/deprecated-ota" name="bootable_deprecated-ota" groups="pdk-cw,pdk-arsp-ag-sot,pdk-arsp-common" remote="lightning" />
   <project path="development" name="development" groups="developers,pdk-cw-fs,pdk-fs,sysui-studio" remote="lightning" />
   <project path="device/generic/car" name="device_generic_car" groups="pdk" remote="lightning" />

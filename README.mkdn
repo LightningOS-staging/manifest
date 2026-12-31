@@ -61,6 +61,30 @@ lightning b
 
 > 💡 **Note**: Default configuration includes Full GMS package
 
+### microG variant
+
+| Flag              | Description                                   | Default |
+| ----------------- | --------------------------------------------- | ------- |
+| `WITH_MICROG :=`  | Build with microG instead of Google apps      | `false` |
+| `WITH_FDROID :=`  | Add F-Droid, only with `WITH_MICROG`          | `false` |
+| `WITH_AURORA :=`  | Add Aurora Store, only with `WITH_MICROG`     | `false` |
+
+Keep `WITH_GMS` unset or `false` for this variant.
+
+#### Credits
+
+The microG variant ships these apps unmodified, signed by their own developers.
+
+| Project | Author | License | Source |
+| --- | --- | --- | --- |
+| microG Services and Companion | microG Project | Apache-2.0 | https://github.com/microg/GmsCore |
+| microG Services Framework (GsfProxy) | microG Project | Apache-2.0 | https://github.com/microg/GsfProxy |
+| F-Droid | F-Droid | GPL-3.0-or-later | https://gitlab.com/fdroid/fdroidclient |
+| Aurora Store | Rahul Kumar Patel | GPL-3.0-or-later | https://gitlab.com/AuroraOSS/AuroraStore |
+
+- Restricted signature spoofing in the framework is from [LineageOS](https://lineageos.org).
+- Fetching and verifying the prebuilts at setup follows [LineageOS for microG](https://github.com/lineageos4microg/android_vendor_partner_gms).
+
 ## 📝 **Build Example**
 
 ```makefile
