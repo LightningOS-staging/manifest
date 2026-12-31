@@ -53,6 +53,8 @@
 
   <!-- External -->
   <project path="external/FadingEdgeLayout" name="external_FadingEdgeLayout" remote="lightning" />
+  <project path="external/Apps" name="GrapheneOS/platform_external_Apps" remote="github-non-los" revision="57a8107a4aba6774c2215fb454772b1a20b7f346" upstream="17-qpr2" />
+  <project path="external/GmsCompatConfig" name="GrapheneOS/platform_external_GmsCompatConfig" remote="github-non-los" revision="fc0f96a916f59759c645f219b4f867b9c5e91fed" upstream="17-qpr2" />
   <project path="external/bouncycastle" name="external_bouncycastle" remote="lightning" />
   <project path="external/libpng" name="external_libpng" groups="pdk" remote="lightning" />
   <project path="external/pffft" name="external_pffft" groups="pdk" remote="lightning" />
@@ -76,6 +78,7 @@
 
   <!-- Kernel -->
   <project path="kernel/configs" name="kernel_configs" groups="vts,pdk" remote="lightning" />
+  <project path="libcore" name="libcore" groups="pdk,sysui-studio" remote="lightning" />
 
   <!-- LineageOS additions -->
   <project path="lineage-sdk" name="lineage-sdk" remote="lightning" />
@@ -108,6 +111,8 @@
   <project path="packages/modules/Permission" name="packages_modules_Permission" groups="pdk-cw-fs,pdk-fs" remote="lightning" />
   <project path="packages/modules/Wifi" name="packages_modules_Wifi" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="lightning" />
   <project path="packages/modules/common" name="packages_modules_common" groups="pdk-cw-fs,pdk-fs" remote="lightning" />
+  <project path="packages/modules/AppSearch" name="packages_modules_AppSearch" groups="pdk" remote="lightning" />
+  <project path="packages/modules/StatsD" name="packages_modules_StatsD" groups="pdk-cw-fs,pdk-fs" remote="lightning" />
   <project path="packages/providers/MediaProvider" name="packages_providers_MediaProvider" groups="pdk-cw-fs,pdk-fs" remote="lightning" />  
   <project path="packages/providers/TelephonyProvider" name="packages_providers_TelephonyProvider" groups="pdk-cw-fs,pdk-fs" remote="lightning" />
   <project path="packages/resources/apps" name="packages_resources_apps" remote="lightning" />
@@ -127,6 +132,7 @@
   <project path="system/memory/libmeminfo" name="system_memory_libmeminfo" groups="pdk" remote="lightning" />
   <project path="system/netd" name="system_netd" groups="pdk" remote="lightning" />  
   <project path="system/sepolicy" name="system_sepolicy" groups="pdk" remote="lightning" />
+  <project path="system/tools/aidl" name="system_tools_aidl" groups="pdk" remote="lightning" />
   <project path="system/update_engine" name="system_update_engine" groups="pdk" remote="lightning" />
   <project path="system/vold" name="system_vold" groups="pdk" remote="lightning" />  
 
@@ -184,6 +190,7 @@
   <project path="packages/apps/DeskClock" name="packages_apps_DeskClock" groups="pdk-fs" remote="lightning" />
   <project path="packages/apps/ContactsPicker" name="packages_apps_ContactsPicker" groups="pdk-fs" remote="lightning" />
   <project path="packages/apps/Dialer" name="packages_apps_Dialer" groups="pdk-fs" remote="lightning" />
+  <project path="packages/apps/GmsCompat" name="packages_apps_GmsCompat" remote="lightning" />
   <project path="packages/apps/Glimpse" name="packages_apps_Glimpse" remote="lightning" />
   <project path="packages/apps/DocumentsUI" name="packages_apps_DocumentsUI" groups="pdk-cw-fs,pdk-fs" remote="lightning" />
   <project path="packages/apps/EmergencyInfo" name="packages_apps_EmergencyInfo" groups="pdk-fs" remote="lightning" />
